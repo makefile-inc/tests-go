@@ -1,4 +1,5 @@
 include makefile-go/include.mk.inc
+include $(CURDIR)/makefile-agents/include.mk.inc
 
 export GO_TEST_PARALLEL = 1
 
